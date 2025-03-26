@@ -207,7 +207,8 @@
 ● 重大利益。當我們認為有必要保護您的重大利益或第三方的重大利益時，我們可能會處理您的訊息，例如涉及對任何人的安全構成潛在威脅的情況。
 
 如果您位於加拿大，本節適用於您。
-如果您給予我們特定的許可，我們可能會處理您的資訊（即，明確同意）將您的個人資訊用於特定目的，或在可以推斷您同意的情況下使用（即，默示同意）。您可以  隨時[撤回您的同意。](https://github.com/Csnet-2025/skills-github-pages/wiki/Home/_edit#withdrawconsent)
+如果您給予我們特定的許可，我們可能會處理您的資訊（即，明確同意）將您的個人資訊用於特定目的，或在可以推斷您同意的情況下使用（即，默示同意）。您可以  隨時[撤回您的同意。]
+
 
 在某些特殊情況下，我們可能根據適用法律被合法允許在未經您同意的情況下處理您的訊息，例如：
 
@@ -292,7 +293,14 @@ Applovin-MAX
 
 ### Google分析
 
-我們可能會與 Google Analytics 分享您的訊息，以追蹤和分析使用服務。我們可能使用的 Google Analytics 廣告功能包括：使用 Google Analytics 進行再行銷，Google 展示廣告網路展示次數報告和Google Analytics 人口統計與興趣報告。若要選擇退出在服務中被 Google Analytics 跟踪，請造訪https://tools.google.com/dlpage/gaoptout。[您可以透過廣告設定](https://adssettings.google.com/)和行動應用程式的廣告設定選擇退出 Google Analytics 廣告功能。其他退出方式包括http://optout.networkadvertising.org/和http://www.networkadvertising.org/mobile-choice。有關 Google 隱私慣例的更多信息，請訪問[Google 隱私和條款頁面](https://policies.google.com/privacy)。
+我們可能會與 Google Analytics 分享您的訊息，以追蹤和分析使用服務。我們可能使用的 Google Analytics 廣告功能包括：使用 Google Analytics 進行再行銷，Google 展示廣告網路展示次數報告和Google Analytics 人口統計與興趣報告。若要選擇退出在服務中被 Google Analytics 跟踪，請造訪https://tools.google.com/dlpage/gaoptout。[您可以透過廣告設定](https://adssettings.google.com/)和行動應用程式的廣告設定選擇退出 Google Analytics 廣告功能。其他退出方式包括
+
+http://optout.networkadvertising.org/
+和
+
+http://www.networkadvertising.org/mobile-choice。
+
+有關 Google 隱私慣例的更多信息，請訪問[Google 隱私和條款頁面](https://policies.google.com/privacy)。
 
 ### 7.我們如何處理您的社群登入資訊？
 

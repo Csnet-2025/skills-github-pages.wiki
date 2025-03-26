@@ -293,7 +293,12 @@ Applovin-MAX
 
 ### Google分析
 
-我們可能會與 Google Analytics 分享您的訊息，以追蹤和分析使用服務。我們可能使用的 Google Analytics 廣告功能包括：使用 Google Analytics 進行再行銷，Google 展示廣告網路展示次數報告和Google Analytics 人口統計與興趣報告。若要選擇退出在服務中被 Google Analytics 跟踪，請造訪https://tools.google.com/dlpage/gaoptout。[您可以透過廣告設定](https://adssettings.google.com/)和行動應用程式的廣告設定選擇退出 Google Analytics 廣告功能。其他退出方式包括
+我們可能會與 Google Analytics 分享您的訊息，以追蹤和分析使用服務。我們可能使用的 Google Analytics 廣告功能包括：使用 Google Analytics 進行再行銷，Google 展示廣告網路展示次數報告和Google Analytics 人口統計與興趣報告。若要選擇退出在服務中被 Google Analytics 跟踪，請造訪
+https://tools.google.com/dlpage/gaoptout。
+
+[您可以透過廣告設定](https://adssettings.google.com/)
+
+和行動應用程式的廣告設定選擇退出 Google Analytics 廣告功能。其他退出方式包括
 
 http://optout.networkadvertising.org/
 和
